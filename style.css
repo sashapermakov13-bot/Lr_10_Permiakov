@@ -1,0 +1,29 @@
+    body {
+        text-align: center;
+        font-family: Arial;
+    }
+    #slot {
+        display: grid;
+        grid-template-columns: repeat(3, 120px);
+        gap: 5px;
+        width: 380px;
+        margin: 20px auto;
+        padding: 10px;
+        background: #6c7aa5;
+    }
+    .cell img {
+        width: 120px;
+        height: 120px;
+        border-radius: 5px;
+        border: 2px solid #333;
+    }
+    #btn {
+        background: lime;
+        padding: 15px 40px;
+        font-size: 22px;
+        font-weight: bold;
+        border: none;
+        border-radius: 10px;
+        cursor: pointer;
+        margin-bottom: 10px;
+    }
